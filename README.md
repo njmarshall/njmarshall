@@ -161,6 +161,7 @@ A 2020 take-home project fully modernized to 2024 standards — demonstrating re
 - 🏢 **Enterprise pedigree** across Salesforce · Microsoft · Indeed · Finix · Ooyala/Dalet
 - 📝 **10 LinkedIn articles published** — sharing AI test automation insights and framework deep dives
 - 📚 Writing "The AI Test Engineer's Handbook" — 20-chapter book on AI test automation for healthcare systems
+- 🎨 "Life in Software Testing" cartoon series — LinkedIn humor and insights for the testing community
 
 ---
 
