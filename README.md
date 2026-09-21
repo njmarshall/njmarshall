@@ -31,11 +31,11 @@ A production-grade Python framework targeting **FHIR R4 healthcare APIs** with t
 
 | Capability | Implementation |
 |-----------|---------------|
-| 🏥 Multi-Domain Testing | Healthcare FHIR, Insurance, Fintech, PetStore — 145 tests passing |
+| 🏥 Multi-Domain Testing | Healthcare FHIR, Insurance, Fintech, PetStore — 178 tests passing |
 | 🤖 AI Test Generation | Anthropic SDK generates tests — 37 AI-generated across 3 domains · DeepEval LLM evaluation |
 | 🔧 Self-Healing Detection | AST parsing detects test drift before CI failures |
 | 📊 Allure Reporting | Published to GitHub Pages on every push |
-| ⚙️ CI/CD | GitHub Actions — 18 parallel jobs, all green |
+| ⚙️ CI/CD | GitHub Actions — 19 parallel jobs, all green |
 | 🎨 Design Patterns | CRTP, Factory, Singleton, Facade, Fluent Interface, Template Method |
 | 🎭 Playwright UI | Browser automation across all 4 domains — 12 UI tests |
 | ⚡ Async Testing | AsyncPoller · EventSequencer — Finix/Indeed patterns · 3 domains |
@@ -45,6 +45,7 @@ A production-grade Python framework targeting **FHIR R4 healthcare APIs** with t
 | 📋 Contract Testing | Pact-style FHIR Patient contract — catches schema drift before deployment |
 | 🤖 Self-Healing Agent | SelfHealingAgent orchestrates all 4 AI pillars into autonomous repair loop |
 | 🔗 Agentic Loop | Guardrails + Generation + Validation + Observability connected end to end |
+| 💳 Payment Testing | Idempotency sandbox, async polling, FastAPI |
 
 > *Validates not just HTTP status codes, but clinical code systems (LOINC, SNOMED), resource references, and OperationOutcome structure — the layer most API test suites skip entirely.*
 
@@ -159,7 +160,7 @@ A 2020 take-home project fully modernized to 2024 standards — demonstrating re
 - 🔥 **Spark Summit 2014** — Co-presented *"Testing Spark: Best Practices"* — 1,000-node elastic cluster testing at Ooyala
 - 💳 **TestRail at Finix** — Battle-tested payment infrastructure test reporting at a Series C fintech
 - 🏢 **Enterprise pedigree** across Salesforce · Microsoft · Indeed · Finix · Ooyala/Dalet
-- 📝 **10 LinkedIn articles published** — sharing AI test automation insights and framework deep dives
+- 📝 **13 LinkedIn articles published** — sharing AI test automation insights and framework deep dives
 - 📚 Writing "The AI Test Engineer's Handbook" — 20-chapter book on AI test automation for healthcare systems
 - 🎨 "Life in Software Testing" cartoon series — LinkedIn humor and insights for the testing community
 
