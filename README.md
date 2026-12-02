@@ -53,7 +53,7 @@ A production-grade Python framework targeting **FHIR R4 healthcare APIs** with t
 
 ---
 
-### ☕ [`ai-test-automation`](https://github.com/njmarshall/ai-test-automation) &nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=flat) ![CI](https://github.com/njmarshall/ai-test-automation/actions/workflows/ci.yml/badge.svg)
+### ☕ [`ai-test-automation`](https://github.com/njmarshall/ai-test-automation) &nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat) ![CI](https://github.com/njmarshall/ai-test-automation/actions/workflows/ci.yml/badge.svg)
 
 **AI-powered enterprise test framework — Java/TestNG**
 
@@ -67,6 +67,27 @@ The Java counterpart — an enterprise-grade RestAssured + TestNG framework with
 | 🏗️ Enterprise Architecture | CRTP, Fluent Interface, Singleton, Factory patterns |
 | 🔁 Dual Language Parity | Mirrors the Python framework — same patterns, different stack |
 
+---
+
+### 🍃 ai-test-automation-spring   `Java` `Spring Boot` `CI`
+### ☕ [`ai-test-automation-spring`](https://github.com/njmarshall/ai-test-automation-spring) &nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JUnit 5](https://img.shields.io/badge/TestNG-FF6C37?style=flat) ![CI](https://github.com/njmarshall/ai-test-automation-spring/actions/workflows/ci.yml/badge.svg)
+
+**AI-native test framework on Spring Boot — Java 21**
+
+The enterprise Spring edition — built from scratch to express the same patterns in Spring's idioms, targeting the Java and Spring Boot stack used across large healthcare and fintech employers like Kaiser Permanente and CVS Health.
+
+| Capability | Implementation |
+| --- | --- |
+| 🤖 AI Test Generation | OpenAPI spec → test cases via `TestGenerator` + LLM |
+| 🏗️ Type-Safe CRTP | Self-typed factory and validator hierarchies, no casts in fluent chains |
+| 🧩 Interface Segregation | `ApiClientFactory` serves multiple API servers per run (SOLID ISP) |
+| ⚡ Async Polling | `pollUntil` / `pollUntilTerminal` / `pollWithBackoff` for prior-auth and claims adjudication |
+| 🛡️ PHI Guardrails | `InputGuard` scrubs PHI before it reaches the model; `OutputGuard` fails closed on leaks |
+| 📊 AI Observability | `ObservedLlmClient` decorator tracks cost, latency, and drift per call |
+| 🍃 Spring-Native Patterns | Container Singleton, Decorator, Facade, Strategy, Factory |
+| ✅ Tested Three Ways | Unit, real-HTTP integration (JDK `HttpServer`), and `@SpringBootTest` context — green CI |
+
+🔁 **Triple-Language Parity** — same architecture in Python, Java, and Spring Boot.
 ---
 
 ### 🐍 [`python-testrail`](https://github.com/njmarshall/python-testrail) &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
