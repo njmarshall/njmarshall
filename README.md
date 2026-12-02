@@ -69,8 +69,7 @@ The Java counterpart — an enterprise-grade RestAssured + TestNG framework with
 
 ---
 
-### 🍃 ai-test-automation-spring   `Java` `Spring Boot` `CI`
-### ☕ [`ai-test-automation-spring`](https://github.com/njmarshall/ai-test-automation-spring) &nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JUnit 5](https://img.shields.io/badge/TestNG-FF6C37?style=flat) ![CI](https://github.com/njmarshall/ai-test-automation-spring/actions/workflows/ci.yml/badge.svg)
+### ☕ [`ai-test-automation-spring`](https://github.com/njmarshall/ai-test-automation-spring) &nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white) ![CI](https://github.com/njmarshall/ai-test-automation-spring/actions/workflows/ci.yml/badge.svg)
 
 **AI-native test framework on Spring Boot — Java 21**
 
