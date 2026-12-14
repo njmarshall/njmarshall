@@ -69,7 +69,7 @@ The Java counterpart — an enterprise-grade RestAssured + TestNG framework with
 
 ---
 
-### ☕ [`ai-test-automation-spring`](https://github.com/njmarshall/ai-test-automation-spring) &nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white) ![CI](https://github.com/njmarshall/ai-test-automation-spring/actions/workflows/ci.yml/badge.svg)
+### ☕ [`ai-test-automation-spring`](https://github.com/njmarshall/ai-test-automation-spring) &nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white) ![CI](https://github.com/njmarshall/ai-test-automation-spring/actions/workflows/ci.yml/badge.svg)
 
 **AI-native test framework on Spring Boot — Java 21**
 
@@ -83,10 +83,14 @@ The enterprise Spring edition — built from scratch to express the same pattern
 | ⚡ Async Polling | `pollUntil` / `pollUntilTerminal` / `pollWithBackoff` for prior-auth and claims adjudication |
 | 🛡️ PHI Guardrails | `InputGuard` scrubs PHI before it reaches the model; `OutputGuard` fails closed on leaks |
 | 📊 AI Observability | `ObservedLlmClient` decorator tracks cost, latency, and drift per call |
+| ⚖️ Evaluation Gate | Deterministic coverage and hallucination checks, plus an LLM-as-judge for quality, before generated tests are trusted |
+| 🔄 Self-Healing Orchestration | `SelfHealingOrchestrator` generates, scores, and feeds failures back for a bounded retry, so every loop is guarded and measured |
+| 🧩 Multi-Backend Proof | One client factory drives healthcare prior auth and insurance claims against two live servers in one run |
 | 🍃 Spring-Native Patterns | Container Singleton, Decorator, Facade, Strategy, Factory |
-| ✅ Tested Three Ways | Unit, real-HTTP integration (JDK `HttpServer`), and `@SpringBootTest` context — green CI |
+| ✅ Tested Three Ways | Unit, real-HTTP integration (JDK `HttpServer`), and `@SpringBootTest` context, with JaCoCo coverage — green CI |
 
-🔁 **Triple-Language Parity** — same architecture in Python, Java, and Spring Boot.
+🔁 **Triple-Language Parity** — all five AI-native pillars (generation, guardrails, observability, evaluation, orchestration) in Python, Java, and Spring Boot.
+
 ---
 
 ### 🐍 [`python-testrail`](https://github.com/njmarshall/python-testrail) &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
