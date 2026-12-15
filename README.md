@@ -53,7 +53,7 @@ A production-grade Python framework targeting **FHIR R4 healthcare APIs** with t
 
 ---
 
-### ☕ [`ai-test-automation`](https://github.com/njmarshall/ai-test-automation) &nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat) ![CI](https://github.com/njmarshall/ai-test-automation/actions/workflows/ci.yml/badge.svg)
+### ☕ [`ai-test-automation`](https://github.com/njmarshall/ai-test-automation) &nbsp; ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) !![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=flat) ![CI](https://github.com/njmarshall/ai-test-automation/actions/workflows/ci.yml/badge.svg)
 
 **AI-powered enterprise test framework — Java/TestNG**
 
