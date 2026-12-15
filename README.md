@@ -149,9 +149,13 @@ A 2020 take-home project fully modernized to 2024 standards — demonstrating re
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
+**Application Frameworks**
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+
 **Test Frameworks**
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 ![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=flat)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white)
 ![RestAssured](https://img.shields.io/badge/RestAssured-009639?style=flat)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
@@ -163,6 +167,7 @@ A 2020 take-home project fully modernized to 2024 standards — demonstrating re
 **CI/CD & Reporting**
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
 ![Allure](https://img.shields.io/badge/Allure-FF6C37?style=flat)
+![JaCoCo](https://img.shields.io/badge/JaCoCo-C21325?style=flat)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 **Healthcare & APIs**
