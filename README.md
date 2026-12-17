@@ -31,13 +31,13 @@ A production-grade Python framework targeting **FHIR R4 healthcare APIs** with t
 
 | Capability | Implementation |
 |-----------|---------------|
-| 🏥 Multi-Domain Testing | Healthcare FHIR, Insurance, Fintech, PetStore — 178 tests passing |
+| 🏥 Multi-Domain Testing | Healthcare FHIR, Insurance, Fintech, Payments — 700+ tests |
 | 🤖 AI Test Generation | Anthropic SDK generates tests — 37 AI-generated across 3 domains · DeepEval LLM evaluation |
 | 🔧 Self-Healing Detection | AST parsing detects test drift before CI failures |
 | 📊 Allure Reporting | Published to GitHub Pages on every push |
 | ⚙️ CI/CD | GitHub Actions — 19 parallel jobs, all green |
 | 🎨 Design Patterns | CRTP, Factory, Singleton, Facade, Fluent Interface, Template Method |
-| 🎭 Playwright UI | Browser automation across all 4 domains — 12 UI tests |
+| 🎭 Playwright UI | Browser automation across 3 domains — 9 UI tests |
 | ⚡ Async Testing | AsyncPoller · EventSequencer — Finix/Indeed patterns · 3 domains |
 | 🛡️ Guardrails | InputGuard scrubs PHI · OutputGuard validates AI code safety |
 | 📊 Observability | AiObserver tracks cost, speed, quality drift per Claude call |
